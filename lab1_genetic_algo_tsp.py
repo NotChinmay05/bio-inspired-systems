@@ -89,15 +89,15 @@ population = create_population()
 
 for generation in range(GENERATIONS):
 
-    print("\n")
-    print("Generation", generation + 1)
+    # print("\n")
+    # print("Generation", generation + 1)
 
-    for i, route in enumerate(population):
+    # for i, route in enumerate(population):
 
-        print(
-            f"Route {i + 1}: {route} "
-            f"Distance = {route_distance(route)}"
-        )
+    #     print(
+    #         f"Route {i + 1}: {route} "
+    #         f"Distance = {route_distance(route)}"
+    #     )
 
     new_population = []
 
